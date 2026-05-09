@@ -1,0 +1,186 @@
+{
+  "model_performance": [
+    {
+      "Model": "Logistic Regression",
+      "ROC_AUC": 0.8053,
+      "Avg_Prec": 0.7608,
+      "F1_Score": 0.7269,
+      "CV_AUC_Mean": 0.7952,
+      "CV_AUC_Std": 0.0139,
+      "Threshold": 0.459
+    },
+    {
+      "Model": "Random Forest",
+      "ROC_AUC": 0.7982,
+      "Avg_Prec": 0.7421,
+      "F1_Score": 0.7211,
+      "CV_AUC_Mean": 0.7853,
+      "CV_AUC_Std": 0.0139,
+      "Threshold": 0.466
+    }
+  ],
+  "business": {
+    "total_customers": 7043,
+    "churn_rate": 0.4548,
+    "avg_monthly_rev": 81.6,
+    "churned_customers": 3203,
+    "monthly_rev_loss": 261353.03,
+    "annual_rev_loss": 3136236.42,
+    "retention_impact": {
+      "10% Retention": {
+        "Customers Saved": 320,
+        "Monthly Revenue Saved": 26135.0,
+        "Annual Revenue Saved": 313624.0
+      },
+      "20% Retention": {
+        "Customers Saved": 640,
+        "Monthly Revenue Saved": 52271.0,
+        "Annual Revenue Saved": 627247.0
+      },
+      "30% Retention": {
+        "Customers Saved": 960,
+        "Monthly Revenue Saved": 78406.0,
+        "Annual Revenue Saved": 940871.0
+      }
+    }
+  },
+  "top_features_lr": [
+    {
+      "Feature": "ChargesPerMonth",
+      "Odds_Ratio": 1.3790706337530774,
+      "P_Value": 0.1963285865819704
+    },
+    {
+      "Feature": "InternetService_Fiber optic",
+      "Odds_Ratio": 1.358041034170075,
+      "P_Value": NaN
+    },
+    {
+      "Feature": "MonthlyCharges",
+      "Odds_Ratio": 1.2286075216879055,
+      "P_Value": 0.46814182124890347
+    },
+    {
+      "Feature": "PaymentMethod_Electronic check",
+      "Odds_Ratio": 1.1797205806653228,
+      "P_Value": NaN
+    },
+    {
+      "Feature": "PaperlessBilling_enc",
+      "Odds_Ratio": 1.0727999403355624,
+      "P_Value": 0.0241942344664956
+    },
+    {
+      "Feature": "StreamingTV_enc",
+      "Odds_Ratio": 1.0378388514574286,
+      "P_Value": 0.9999999858363147
+    },
+    {
+      "Feature": "SeniorCitizen",
+      "Odds_Ratio": 1.0192844597396737,
+      "P_Value": 0.5383058506479608
+    },
+    {
+      "Feature": "gender_enc",
+      "Odds_Ratio": 1.007495941569705,
+      "P_Value": 0.8101314418379046
+    },
+    {
+      "Feature": "LongTermCustomer",
+      "Odds_Ratio": 1.0,
+      "P_Value": 1.0
+    },
+    {
+      "Feature": "HighMonthly",
+      "Odds_Ratio": 1.0,
+      "P_Value": 1.0
+    }
+  ],
+  "top_features_rf": [
+    {
+      "Feature": "Contract_enc",
+      "Importance": 0.1698897996597972
+    },
+    {
+      "Feature": "MonthlyCharges",
+      "Importance": 0.12518897910843696
+    },
+    {
+      "Feature": "ChargesPerMonth",
+      "Importance": 0.12388947147211926
+    },
+    {
+      "Feature": "tenure",
+      "Importance": 0.11548249577375046
+    },
+    {
+      "Feature": "TotalCharges",
+      "Importance": 0.10065779713429777
+    },
+    {
+      "Feature": "InternetService_Fiber optic",
+      "Importance": 0.06662431711072042
+    },
+    {
+      "Feature": "LongTermCustomer",
+      "Importance": 0.03804686570576105
+    },
+    {
+      "Feature": "InternetService_No",
+      "Importance": 0.03181464848084848
+    },
+    {
+      "Feature": "ServiceCount",
+      "Importance": 0.030478046631221976
+    },
+    {
+      "Feature": "InternetService_DSL",
+      "Importance": 0.01934928985745872
+    },
+    {
+      "Feature": "HighMonthly",
+      "Importance": 0.01484549121288406
+    },
+    {
+      "Feature": "PaymentMethod_Electronic check",
+      "Importance": 0.013991450908751415
+    },
+    {
+      "Feature": "Partner_enc",
+      "Importance": 0.01335819856925469
+    },
+    {
+      "Feature": "NoProtection",
+      "Importance": 0.010051539479661644
+    },
+    {
+      "Feature": "PaymentMethod_Credit card (automatic)",
+      "Importance": 0.010021616538433515
+    }
+  ],
+  "risk_segments": {
+    "Low": 382,
+    "Medium": 519,
+    "High": 508
+  },
+  "confusion_matrix_lr": [
+    [
+      556,
+      212
+    ],
+    [
+      154,
+      487
+    ]
+  ],
+  "confusion_matrix_rf": [
+    [
+      501,
+      267
+    ],
+    [
+      129,
+      512
+    ]
+  ]
+}
