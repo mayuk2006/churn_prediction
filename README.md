@@ -218,3 +218,4 @@ This project demonstrates:
 
 *MSc Statistics | Business Analytics Track | Customer Churn Prediction Portfolio Project*  
 *Dataset: Synthetic Telco (7,043 customers) · Models: Scikit-learn · Dashboard: Streamlit*
+"# churn_prediction" 
